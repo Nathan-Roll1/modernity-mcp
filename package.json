@@ -1,0 +1,37 @@
+{
+  "name": "modernity-mcp",
+  "version": "1.2.0",
+  "description": "MCP server for Modernity — live data + developer tools for Cursor and Claude",
+  "main": "dist/index.js",
+  "bin": {
+    "modernity-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "modernity",
+    "cursor",
+    "claude",
+    "live-data",
+    "streaming"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
